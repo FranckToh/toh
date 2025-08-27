@@ -1,0 +1,248 @@
+{
+  "project_name": "Supreme Athletics Website",
+  "project_description": "Professional sports agency website with comprehensive athlete management services",
+  "master_prompt": {
+    "objective": "Create a world-class, professional website for Supreme Athletics, a unique sports agency",
+    "primary_goal": "Attract talented athletes, their families, and potential investors by clearly communicating the agency's core philosophy of protection, integrity, and debt-free, long-term development",
+    "core_brand_identity": {
+      "central_theme": "Being a protector in a predatory industry",
+      "ark_vs_titanic_analogy": "Supreme Athletics is the Ark—a safe haven built with foresight, care, and resilience to protect athletes' futures. This contrasts with other agencies (the 'Titanics') that are flashy but lead to devastating outcomes",
+      "protector_vs_predator_mission": "The agency acts as the 'Avengers' or 'Good Shepherd' of athlete management. Its mission is to shield athletes from the 'wolves' of the industry who use flashy perks to saddle young talent with debt",
+      "debt_free_model": "Critical differentiator. The agency operates on a debt-free model. Focus is on real investment in an athlete's long-term financial security through financial literacy and sustainable endorsements, not on extravagant perks that create financial obligations"
+    },
+    "key_partnership": "Strategic partnership with Cali Strong is a cornerstone of the brand and must be heavily featured. It should be presented as a shared philosophy and a unified front that provides athletes with unparalleled resources, exposure, and protection"
+  },
+  "visual_identity": {
+    "color_scheme": {
+      "primary_colors": ["white", "gold"],
+      "additional_colors": ["green", "red"],
+      "final_scheme": "Green (from vestible.co/news) + Red + Gold combination",
+      "color_usage": {
+        "hero_tagline": "Green → Yellow → Red gradient",
+        "buttons": "Vibrant green gradients",
+        "service_icons": "Bright green accents",
+        "section_headers": "Dynamic three-color gradients",
+        "partnership_cards": "Green accent headers",
+        "accomplishment_icons": "Vibrant green styling",
+        "carousel_indicators": "Green active states"
+      }
+    },
+    "design_principles": [
+      "Professional sophistication that appeals to parents",
+      "Modern, dynamic energy that attracts young athletes",
+      "Unique brand identity that stands out in the sports agency market",
+      "Cohesive design across all sections and devices"
+    ]
+  },
+  "content_structure": {
+    "required_sections_order": [
+      {
+        "id": 1,
+        "name": "Meet Our Athletes",
+        "description": "Young Money APAA Sports athletes showcase"
+      },
+      {
+        "id": 2,
+        "name": "Young Money Sports",
+        "description": "Athletes gallery with carousel functionality"
+      },
+      {
+        "id": 3,
+        "name": "The Pro Athletes",
+        "description": "Professional athletes we've worked with"
+      },
+      {
+        "id": 4,
+        "name": "Strategic Partnership with Cali Strong",
+        "description": "Partnership showcase with image gallery"
+      },
+      {
+        "id": 5,
+        "name": "What We Do and Our Services",
+        "description": "Merged section combining services and capabilities"
+      },
+      {
+        "id": 6,
+        "name": "Meet Our Team",
+        "description": "Team member profiles with clickable photos"
+      },
+      {
+        "id": 7,
+        "name": "Testimonials",
+        "description": "Instagram reels and article links"
+      },
+      {
+        "id": 8,
+        "name": "Contact Us",
+        "description": "Contact information and details"
+      }
+    ]
+  },
+  "detailed_instructions": {
+    "hero_section": {
+      "youtube_videos": [
+        {
+          "initial_video": "https://youtu.be/EQ4SLrHnoWk?si=k1LNeF5KTGLzlbLr",
+          "description": "Powerful intro video with cinematic styling"
+        },
+        {
+          "final_video": "https://youtu.be/QVXYNMC7DjI?si=BFkbH2rcTgoCZP1h",
+          "description": "Updated video for hero section"
+        }
+      ],
+      "branding_changes": {
+        "navigation": "Remove 'Supreme Athletics' text next to SA logo, keep only SA logo in top left",
+        "hero_title": "Change 'SUPREME ATHLETICS' from white to major green color"
+      },
+      "audio_controls": "Leon Muhammad presentation audio with matching green theme"
+    },
+    "young_money_section": {
+      "name_changes": [
+        {
+          "from": "Young Money Sports",
+          "to": "Young Money APAA Sports"
+        }
+      ],
+      "website_link": "https://www.youngmoneyapaasports.com/",
+      "logo_placement": "Add Young Money APAA Sports logo to athlete gallery carousel (not as separate header)",
+      "athlete_guidelines": {
+        "image_requirements": "Pictures need to be centered so you can see the players",
+        "text_policy": "Remove any writing you added to the player pics",
+        "naming_policy": "We just want pics and no writing in players gallery",
+        "unnamed_players": "Players that are not named don't add any info"
+      }
+    },
+    "nil_section": {
+      "section_name": "Key NIL & Agency Signings",
+      "final_instruction": "Delete the entire section titled 'Key NIL & Agency Signings' from the page",
+      "athlete_photos": "Just leave pics and remove the names under each pic"
+    },
+    "team_section": {
+      "image_requirements": {
+        "cropping": "Ensure all profile pictures are displayed fully without heads being cut off",
+        "clickability": "Make all profile pictures clickable so that visitors can see the full-size version"
+      },
+      "team_members": [
+        {
+          "name": "Daniel Rouzan",
+          "position": "Director of Player Personnel",
+          "note": "Name was initially mismatched with Eric Love - corrected"
+        },
+        {
+          "name": "Eric Love", 
+          "position": "Director of Basketball Operations",
+          "note": "Name was initially mismatched with Daniel Rouzan - corrected"
+        },
+        {
+          "name": "Abu Hamza Muhammad",
+          "position": "Law Student Intern",
+          "university": "Loyola University",
+          "photo_update": "Replace current picture with new professional headshot (1000057007.jpg)"
+        },
+        {
+          "name": "Qiyamah Muhammad",
+          "position": "Executive Administrator Intern",
+          "photo": "1000059219.jpg",
+          "description": "Highly motivated and detail-oriented Executive Administrator Intern whose dedication, integrity, and strategic focus make her an invaluable asset to Supreme Athletics. With a passion for excellence and a commitment to fostering success, Qiyamah brings a unique combination of administrative expertise, organizational skills, and a deep understanding of athlete development and management."
+        }
+      ]
+    },
+    "testimonials_section": {
+      "instagram_reels": [
+        "https://www.instagram.com/reel/DLpznR6MQJp/?igsh=b2hqYzJkMXB5MHUw",
+        "https://www.instagram.com/reel/DJZEHwZtNqL/?igsh=MXJtbWRhamc0cWpvZA==",
+        "https://www.instagram.com/reel/DJNHh92Swaw/?igsh=bHU0bXZyZnZ3M2w2MQ==",
+        "https://www.instagram.com/reel/DJCMrZgN9j6/?igsh=MXFsMWRlZnZ3M2w2MQ=="
+      ],
+      "article_links": [
+        "https://u1hoops.com/2025/08/02/elijah-muhammad-jr-is-the-nfl-agent-you-should-know-from-nil-dealmaker-to-young-money-apaa-sports-star/",
+        "https://u1hoops.com/2025/07/27/from-germantown-star-to-unlv-recruit-yasir-muhammads-lockdown-db-transition/",
+        "https://u1hoops.com/2025/07/28/the-reed-siblings-are-next-californias-rising-basketball-duo-you-need-to-know/",
+        "https://u1hoops.com/2025/06/20/%F0%9F%8F%80-spotlight-daniel-rouzan-las-vegas-bred-forward-finding-his-moment-at-bethune-cookman/",
+        "https://sdvoyager.com/interview/meet-leon-muhammad-of-supreme-athletics-inc/"
+      ]
+    },
+    "contact_information": {
+      "email": "ceosupremeathletics@proton.me",
+      "website_reference": "Remove website part since we are the ones making the website"
+    },
+    "services_section": {
+      "merge_instruction": "Combine the 'What We Do' section and the 'Our Services' section into a single, unified section",
+      "pdf_integration": "Extract data, font colors, and design specifications from SupremeAthleticspresentation2025.pdf and implement on website"
+    },
+    "cali_strong_section": {
+      "image_requirements": "Add all pics named 'cali' there and make images clickable",
+      "partnership_benefits": [
+        "Premium Apparel - High-quality athletic and lifestyle apparel",
+        "Brand Excellence - Collaborative branding initiatives",
+        "Lifestyle Enhancement - Complete lifestyle packages"
+      ]
+    }
+  },
+  "athlete_management": {
+    "athletes_to_remove": [
+      {
+        "image": "1000042927.jpg",
+        "description": "NFL player in Washington Commanders gear with 'W' hat - remove from gallery"
+      },
+      {
+        "image": "1000047315.jpg", 
+        "description": "Group photo - remove and replace with new athlete"
+      }
+    ],
+    "athletes_to_add": [
+      {
+        "image": "1000049931.jpg",
+        "description": "Football player in DuPage jersey (#77)"
+      },
+      {
+        "image": "1000049930.jpg",
+        "description": "Basketball player (Lobos #0)"
+      },
+      {
+        "image": "1000056274.png",
+        "description": "Comprehensive athlete promotional collage"
+      }
+    ],
+    "accomplishments_update": {
+      "athlete_count": "Update from 3 to 4 athletes signed to Young Money APAA Sports",
+      "athletes_list": [
+        "Armanyie Reed (Basketball)",
+        "Phillip Reed Jr. (Basketball)",
+        "Yasir Muhammad (Football)", 
+        "Daniel Rouzan (Basketball)"
+      ]
+    }
+  },
+  "technical_requirements": {
+    "framework": "React with Vite",
+    "styling": "Tailwind CSS",
+    "responsive_design": "Mobile-first approach",
+    "image_handling": "Clickable images with modal functionality",
+    "carousel_functionality": "Smooth transitions with indicators",
+    "color_scheme": "Green (#22c55e), Red (#ef4444), Gold (#fbbf24)",
+    "deployment": "Netlify-ready build with all assets optimized"
+  },
+  "content_guidelines": {
+    "image_policy": "No text overlays on athlete photos",
+    "naming_policy": "Clean visual presentation without names for unnamed players",
+    "branding_removal": "Remove external branding for final deployment",
+    "chatbot_integration": "SA logo chatbot with comprehensive responses about services, partnerships, and contact information"
+  },
+  "final_deliverables": {
+    "website_features": [
+      "Cinematic YouTube intro",
+      "Green, red, gold color scheme throughout",
+      "4-member team with clickable photos",
+      "Comprehensive testimonials with Instagram reels and articles",
+      "Young Money APAA Sports integration with logo and link",
+      "Cali Strong partnership showcase with clickable images",
+      "Mobile responsive design",
+      "Professional athlete galleries",
+      "Merged services section",
+      "Contact information with updated email"
+    ],
+    "deployment_package": "Netlify-ready zip file with all optimized assets"
+  }
+}
+
